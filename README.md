@@ -1,0 +1,1 @@
+copy-paste the code on your notepad and save it as .html then double click the file and there you go! a full working greek language encryption tool! I promised you encryption and encryption it is!! it's a whole language there so if you hurry much...you shouldn't.
